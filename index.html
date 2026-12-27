@@ -54,15 +54,15 @@
       <div id="boardScoring" class="board-scoring hidden">
         <div class="board-total"><span>Dobások</span><strong id="dartTotal">0</strong><small id="dartCount">0 / 3 nyíl</small></div>
         <div id="dartValues" class="dart-values"><span>–</span><span>–</span><span>–</span></div>
-        <svg id="dartBoard" class="dart-board" viewBox="0 0 320 320" role="img" aria-label="Interaktív darts tábla"></svg>
+        <div class="board-wrap"><svg id="dartBoard" class="dart-board" viewBox="0 0 320 320" role="img" aria-label="Interaktív darts tábla"></svg><button id="missDart" class="button button-secondary miss-overlay" type="button">Mellé (0)</button></div>
         <div class="board-actions">
-          <button id="missDart" class="button button-secondary" type="button">Mellé (0)</button>
           <button id="undoDart" class="button button-secondary" type="button" disabled>Utolsó nyíl törlése</button>
         </div>
         <p class="hint center">Koppints a táblán a találat helyére. Három nyíl után a kör automatikusan rögzül.</p>
       </div>
       <button id="submitThrow" class="button button-primary full">Dobás rögzítése és levonás</button>
       <div id="status" class="status hidden" role="status"></div>
+      <div id="confirmTurn" class="confirm-turn hidden"><strong id="confirmSummary"></strong><p>Ezekkel a dobásokkal véglegesíted a kört?</p><div class="confirm-actions"><button id="editTurn" class="button button-secondary" type="button">Javítás</button><button id="confirmTurnBtn" class="button button-primary" type="button">Megerősítés</button></div></div>
     </section>
 
     <section id="checkoutSection" class="panel checkout-panel hidden">
@@ -78,6 +78,7 @@
       <button id="newGameWinner" class="button button-primary full">Új játék indítása</button>
     </section>
 
+    <section class="panel history-panel"><div class="section-head"><h2>Korábbi játékok</h2></div><div id="gameHistory" class="game-history"><p class="hint">A befejezett játékok itt jelennek meg.</p></div></section>
     <footer class="actions">
       <button id="undoBtn" class="button button-secondary" disabled>↶ Visszavonás</button>
       <button id="newGameBtn" class="button button-danger-light">Új játék</button>

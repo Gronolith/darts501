@@ -16,3 +16,12 @@
 5. Kapcsold be a „Megnyitás webalkalmazásként” opciót, ha megjelenik, majd koppints a Hozzáadásra.
 
 Fontos: a PWA fájlcsomag elkészült, de önmagában még nincs nyilvános webcíme. A telepítéshez HTTPS-es tárhelyre kell feltölteni. A játékállás az adott böngésző/eszköz helyi tárhelyén mentődik, nem szinkronizál több telefon között.
+
+
+## v4 újdonságok
+- Utolsó három nyíl pontszámából számított, élő háromnyilas átlag.
+- Kiszállóajánlások frissítése a táblán rögzített minden dobás után.
+- A táblás körök véglegesítése külön megerősítést kér.
+- Körönkénti dobásösszegzés a találatok nevével.
+- Javított klasszikus tábla-színezés, szélesebb tripla kattintási sáv és áthelyezett Mellé gomb.
+- Befejezett játékok helyi előzményei játékosnevekkel és átlagokkal.
