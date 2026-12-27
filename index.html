@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8fa">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Darts 501">
+  <meta name="description" content="Egyszerű, offline is használható 501-es darts pontozó kiszállósegéddel.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Darts 501</title>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">501</div><div><h1>Darts 501</h1><p>LETISZTULT PONTOZÓ</p></div></div>
+      <button id="installBtn" class="button button-light hidden">Telepítés</button>
+    </header>
+
+    <section class="panel setup-panel">
+      <div class="section-head"><h2>Játékszabály</h2><span class="pill">501 pont</span></div>
+      <div class="segmented">
+        <button class="segment active" data-mode="double">Double Out</button>
+        <button class="segment" data-mode="straight">Straight Out</button>
+      </div>
+      <p class="hint" id="ruleHint">Duplával vagy Bull-lal kell pontosan nullára érni.</p>
+    </section>
+
+    <section class="players-section">
+      <div class="section-head"><h2>Játékosok</h2><button id="editPlayers" class="text-button">Szerkesztés</button></div>
+      <div id="players" class="players"></div>
+      <form id="addPlayerForm" class="add-player">
+        <input id="playerName" maxlength="24" placeholder="Új játékos neve" autocomplete="off">
+        <button class="button button-secondary" type="submit">Hozzáadás</button>
+      </form>
+    </section>
+
+    <section class="panel turn-panel">
+      <div class="section-head"><h2>Aktuális dobás</h2><span id="turnName" class="pill pill-green">Játékos 1</span></div>
+      <div class="score-display"><strong id="remainingScore">501</strong><span>pont maradt</span></div>
+      <label class="sr-only" for="throwScore">Három nyíl összpontszáma</label>
+      <input id="throwScore" class="score-input" type="number" inputmode="numeric" min="0" max="180" placeholder="Dobott összpontszám (0–180)">
+      <button id="submitThrow" class="button button-primary full">Dobás rögzítése és levonás</button>
+      <p class="hint center">A három nyíl összpontszámát írd be. A játék automatikusan vált a következő játékosra.</p>
+      <div id="status" class="status hidden" role="status"></div>
+    </section>
+
+    <section id="checkoutSection" class="panel checkout-panel hidden">
+      <div class="section-head"><h2>🎯 Kiszállósegéd</h2><span id="checkoutBadge" class="pill pill-green">Kiszállható</span></div>
+      <div class="checkout-score" id="checkoutScore">170 pont</div>
+      <p id="checkoutIntro" class="hint">Ajánlott útvonalak, a preferált dupla befejezésekkel előre sorolva.</p>
+      <div id="checkoutRoutes" class="routes"></div>
+      <p class="tiny-note">A sorrend gyakorlati ajánlási heurisztika, nem hivatalos népszerűségi statisztika. A kombinációk legfeljebb három nyílból állnak.</p>
+    </section>
+
+    <section id="winnerPanel" class="panel winner-panel hidden">
+      <div class="trophy">🏆</div><h2 id="winnerName">Győztes!</h2><p>Megnyerte a játékot!</p>
+      <button id="newGameWinner" class="button button-primary full">Új játék indítása</button>
+    </section>
+
+    <footer class="actions">
+      <button id="undoBtn" class="button button-secondary" disabled>↶ Visszavonás</button>
+      <button id="newGameBtn" class="button button-danger-light">Új játék</button>
+    </footer>
+    <p class="footer-note">Az állás automatikusan mentődik ezen az eszközön.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
