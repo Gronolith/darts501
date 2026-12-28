@@ -58,11 +58,11 @@
         <div class="board-actions">
           <button id="undoDart" class="button button-secondary" type="button" disabled>Utolsó nyíl törlése</button>
         </div>
-        <p class="hint center">Koppints a táblán a találat helyére. Három nyíl után a kör automatikusan rögzül.</p>
+        <p class="hint center">Koppints a táblán a találat helyére. A kör véglegesítése előtt jóváhagyást kérünk. Ha korábban szabályos kiszálló vagy bust történik, a dobás azonnal lezárul.</p>
       </div>
       <button id="submitThrow" class="button button-primary full">Dobás rögzítése és levonás</button>
       <div id="status" class="status hidden" role="status"></div>
-      <div id="confirmTurn" class="confirm-turn hidden"><strong id="confirmSummary"></strong><p>Ezekkel a dobásokkal véglegesíted a kört?</p><div class="confirm-actions"><button id="editTurn" class="button button-secondary" type="button">Javítás</button><button id="confirmTurnBtn" class="button button-primary" type="button">Megerősítés</button></div></div>
+      <div id="confirmTurn" class="confirm-turn confirm-modal hidden"><strong id="confirmSummary"></strong><p>Ezekkel a dobásokkal véglegesíted a kört?</p><div class="confirm-actions"><button id="editTurn" class="button button-secondary" type="button">Javítás</button><button id="confirmTurnBtn" class="button button-primary" type="button">Megerősítés</button></div></div>
     </section>
 
     <section id="checkoutSection" class="panel checkout-panel hidden">
