@@ -16,3 +16,37 @@
 .history-empty{color:#64748b;font-size:.9rem}
 
 .confirm-modal{position:fixed;z-index:1000;inset:0;margin:0;padding:24px;display:flex;flex-direction:column;justify-content:center;max-width: min(92vw,480px);height:max-content;top:50%;left:50%;transform:translate(-50%,-50%);box-shadow:0 20px 80px #0005;background:#fff;border:1px solid #d6a84b;border-radius:18px}.confirm-modal:before{content:"";position:fixed;z-index:-1;inset:-100vh -100vw;background:#10182088;pointer-events:none}
+
+
+/* v6: confirmation dialog layout and readable contrast */
+.confirm-modal{
+  width:calc(100vw - 40px);
+  max-width:420px;
+  padding:22px;
+  color:#17212b;
+}
+.confirm-modal strong{
+  display:block;
+  color:#17212b;
+  font-size:1.05rem;
+  line-height:1.4;
+  overflow-wrap:anywhere;
+}
+.confirm-modal p{
+  color:#17212b;
+  line-height:1.5;
+}
+.confirm-actions{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:10px;
+  width:100%;
+  margin-top:4px;
+}
+.confirm-actions .button{
+  width:100%;
+  min-width:0;
+  white-space:normal;
+  padding:12px 8px;
+  text-align:center;
+}
